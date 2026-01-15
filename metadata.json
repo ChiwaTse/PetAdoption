@@ -1,0 +1,7 @@
+{
+  "name": "PawPals - 宠物领养平台",
+  "description": "PawPals 是一个现代化的宠物领养平台，连接渴望新家的萌宠与有爱心的领养者。提供流畅的搜索体验、详细的宠物信息和简单的在线申请流程。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
